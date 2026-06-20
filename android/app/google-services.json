@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "240967966033",
+    "project_id": "payment-app-88968",
+    "storage_bucket": "payment-app-88968.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:240967966033:android:b8d0e057dd2aac67fe0770",
+        "android_client_info": {
+          "package_name": "com.example.paymentapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVziZJphUE0oAaypoNULX2bhuuzlNdIBs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
